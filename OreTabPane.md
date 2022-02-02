@@ -1,9 +1,9 @@
 # OreTabPane - closeable and (optionally) draggable tabs
 
-`OreTabPane` is based on `JTabbedPane` wrapped in `JLayer` using `OreTabPaneUI`.
+`OreTabPane` is based on `javax.swing.JTabbedPane` wrapped in `javax.swing.JLayer` using `OreTabPaneUI`.
 As tabs, `OreTab` objects are used, which have:
 * tab content - `OreTab.content` - any component;
-* tab title - `OreTab.title` - also any component, the easiest way is to use `JLabel`;
+* tab title - `OreTab.title` - also any component, the easiest way is to use `javax.swing.JLabel`;
 * flag for displaying the tab close button `OreTab.closeable`.
 
 Adding, removing, moving and selecting tabs is done using the `OreTabPane.model` model,
@@ -33,5 +33,5 @@ this is the `OreTabPaneUI.dropLocationDefaultColor` property.
 If you want to change how the tab behaves when the close button is clicked,
 it's better to override the `OreTab.closeClicked` method.
 For example, the method returns `false` (so the tab will not be removed),
-then inside `EventQueue.invokeLater` a dialog about unsaved data is displayed,
+then inside `java.awt.EventQueue.invokeLater` a dialog about unsaved data is displayed,
 and after closing this dialog, the tab is removed (`this.pane?.model?.removeTab( this)`). 
