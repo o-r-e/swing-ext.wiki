@@ -1,3 +1,5 @@
+# OreDnDImageRender - Image rendering during the Drop and Drop process
+
 `OreDnDImageRender` is NOT thread-safe, all its properties must be changed in the
 `java.awt.EventQueue.dispatchThread` thread.
 
