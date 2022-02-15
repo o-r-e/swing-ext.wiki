@@ -59,4 +59,11 @@ val info: OreSwingShapeInfo = OreSwingShapeInfo(viewBox, pathString)
 
 In the last example, `pathString` will be converted to `Shape` using the `OreSwingSVGPathParser.parse` method.
 
-You can create an image based on this object using the `OreSwingShapeInfo.toImage` method.
+You can create an image based on this object using the `OreSwingShapeInfo.toImage` method:
+
+```kotlin
+val info: OreSwingShapeInfo = OreSwingShapeInfo(viewBox, pathString)
+val image: BufferedImage = info.toImage(fill = true) { graphics ->
+    graphics.color = Color.RED
+}
+```
