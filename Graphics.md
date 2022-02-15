@@ -22,9 +22,9 @@ graphics.fill(path)
 graphics.draw(path)
 ```
 
-## OreSwingShapeInfo - информация о фигуре
+## OreSwingShapeInfo - shape information :)
 
-Suitable for storing information in a form similar to such an SVG images:
+Suitable for storing shape information in a form similar to such an SVG images:
 
 ```xml
 <svg viewBox="0 0 100 100">
