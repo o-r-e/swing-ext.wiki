@@ -26,18 +26,18 @@ To change the display settings, it is better to use `UIManager.put` with paramet
 
 | Key | Description | Class of value |
 | --- | --- | --- |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__IDLE` | Key of default value for `closeButtonImageIdle` | `java.awt.Image` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__HOVERED` | Key of default value for `closeButtonImageHovered` | `java.awt.Image` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__PRESSED` | Key of default value for `closeButtonImagePressed` | `java.awt.Image` |
-| `OreTabPaneUI.UI_KEY__DROP_LOCATION__COLOR` | Key of default value for `dropLocationColor` | `java.awt.Color` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__WIDTH` | Key of default value for `closeButtonSize.width` | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__HEIGHT` | Key of default value for `closeButtonSize.height` | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_TOP` | Key for default padding of the close button from the top edge of the close button area (see description for `closeButtonPlaceSize`) | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_LEFT` | Key for default padding of the close button from the left edge of the close button area (see description for `closeButtonPlaceSize`) | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_BOTTOM` | Key for default padding of the close button from the bottom edge of the close button area (see description for `closeButtonPlaceSize`) | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_RIGHT` | Key for default padding of the close button from the right edge of the close button area (see description for `closeButtonPlaceSize`) | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__TRANSLATE_X` | Key of default value for `closeButtonTranslate.x` | `kotlin.Int` |
-| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__TRANSLATE_Y` | Key of default value for `closeButtonTranslate.y` | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__IDLE` | Key of default value for `OreTabPaneUI.closeButtonImageIdle` | `java.awt.Image` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__HOVERED` | Key of default value for `OreTabPaneUI.closeButtonImageHovered` | `java.awt.Image` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__PRESSED` | Key of default value for `OreTabPaneUI.closeButtonImagePressed` | `java.awt.Image` |
+| `OreTabPaneUI.UI_KEY__DROP_LOCATION__COLOR` | Key of default value for `OreTabPaneUI.dropLocationColor` | `java.awt.Color` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__WIDTH` | Key of default value for `OreTabPaneUI.closeButtonSize.width` | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__HEIGHT` | Key of default value for `OreTabPaneUI.closeButtonSize.height` | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_TOP` | Key for default padding of the close button from the top edge of the close button area (see description for `OreTabPaneUI.closeButtonPlaceSize`) | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_LEFT` | Key for default padding of the close button from the left edge of the close button area (see description for `OreTabPaneUI.closeButtonPlaceSize`) | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_BOTTOM` | Key for default padding of the close button from the bottom edge of the close button area (see description for `OreTabPaneUI.closeButtonPlaceSize`) | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_RIGHT` | Key for default padding of the close button from the right edge of the close button area (see description for `OreTabPaneUI.closeButtonPlaceSize`) | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__TRANSLATE_X` | Key of default value for `OreTabPaneUI.closeButtonTranslate.x` | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__TRANSLATE_Y` | Key of default value for `OreTabPaneUI.closeButtonTranslate.y` | `kotlin.Int` |
 
 An example of changing these settings:
 
