@@ -29,7 +29,7 @@ To change the display settings, it is better to use `UIManager.put` with paramet
 | `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__IDLE` | Key of default value for `closeButtonImageIdle` | `java.awt.Image` |
 | `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__HOVERED` | Key of default value for `closeButtonImageHovered` | `java.awt.Image` |
 | `OreTabPaneUI.UI_KEY__CLOSE_BUTTON_IMAGE__PRESSED` | Key of default value for `closeButtonImagePressed` | `java.awt.Image` |
-| `OreTabPaneUI.UI_KEY__DROP_LOCATION__COLOR` | Key of default value for `dropLocationColor` | `kotlin.Int` |
+| `OreTabPaneUI.UI_KEY__DROP_LOCATION__COLOR` | Key of default value for `dropLocationColor` | `java.awt.Color` |
 | `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__WIDTH` | Key of default value for `closeButtonSize.width` | `kotlin.Int` |
 | `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__HEIGHT` | Key of default value for `closeButtonSize.height` | `kotlin.Int` |
 | `OreTabPaneUI.UI_KEY__CLOSE_BUTTON__PADDING_TOP` | Key for default padding of the close button from the top edge of the close button area (see description for `closeButtonPlaceSize`) | `kotlin.Int` |
